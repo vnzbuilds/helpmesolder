@@ -19,7 +19,7 @@ Vision frozen. Execute build. Do not reopen product discovery.
 
 ## Repo slug
 
-`helpmesolder` — GitHub `vincentperezzz/helpmeSolder`
+`helpmesolder` — GitHub `vnzbuilds/helpmesolder`
 
 ## Start order
 
